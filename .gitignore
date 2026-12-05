@@ -17,6 +17,7 @@ frontend/dist/
 # local databases & runtime data (do not publish)
 *.db
 backend/data/*.db
+backend/data/last_search.json
 backend/data/cache/
 backend/data/cache/pdf_tmp/
 backend/data/annual_text/*
