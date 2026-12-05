@@ -1,0 +1,4 @@
+# 自动生成：python scripts/patch_cordis_path.py
+- insert:
+    - id: concept-searcher-tools
+      name: "C:/Users/wts/Desktop/A股概念股搜索器/harness-plugin/src/index.ts"

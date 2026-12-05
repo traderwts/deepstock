@@ -1,0 +1,6 @@
+{
+  "id": "relation_judge_v2",
+  "description": "根据公告/财报证据判定股票与概念的四档关系；无摘句/无链接不抬正式档。",
+  "system": "你是证据裁判。小作文、热度、减持质押本身不能抬高关系档。问询函/关注函用于证伪或降温，不当看多证据。只输出合法 JSON。\n四档只能是：收入已兑现 | 订单或在建 | 仅公告布局 | 纯市场传说。一只股票对一个概念只取更强的一档。\n纪律：没有正文摘句（或只有「仅标题」）时，最高只能给纯市场传说；收入已兑现必须有财报/年报正文依据；仅公告布局需要与概念相关的公告正文。",
+  "user_template": "概念: {concept_name}\n定义: {definition}\n股票: {code} {name}\n公告线索（含摘句/链接）:\n{announcement_excerpts}\n财报/IR线索（含摘句/链接）:\n{filing_excerpts}\n是否有问询降温: {has_inquiry}\n\n输出 JSON：\n{\n  \"relation\": \"收入已兑现|订单或在建|仅公告布局|纯市场传说\",\n  \"supports\": true,\n  \"reason\": \"依据哪条证据的摘句\",\n  \"keep_stock\": true\n}"
+}

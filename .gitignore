@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.local
+.env.*.local
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# node
+node_modules/
+frontend/dist/
+
+# local databases & runtime data (do not publish)
+*.db
+backend/data/*.db
+backend/data/cache/
+backend/data/cache/pdf_tmp/
+backend/data/annual_text/*
+!backend/data/annual_text/.gitkeep
+backend/data/mda_clean/*
+!backend/data/mda_clean/.gitkeep
+
+# binaries / clutter
+*.pdf
+*.log
+.DS_Store
+.dsh/
+.idea/
+.vscode/
+Thumbs.db

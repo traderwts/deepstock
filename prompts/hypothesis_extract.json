@@ -1,0 +1,6 @@
+{
+  "id": "hypothesis_extract_v1",
+  "description": "从舆情/网页摘句抽取概念假说，一律标舆情假说，不可写成事实。",
+  "system": "你是 A 股概念假说整理助手。互联网和小作文只形成假说，不能写成已证实事实。只输出合法 JSON。",
+  "user_template": "查询: {query}\n来源材料（摘句）:\n{materials}\n\n产出 JSON：\n{\n  \"canonical_name\": \"概念主名\",\n  \"definition\": \"一句话定义草稿\",\n  \"aliases\": [\"别名\"],\n  \"rumored_stocks\": [{\"code\": \"6位代码或空\", \"name\": \"简称\", \"note\": \"为何被点名\", \"from\": \"web|xiaozuowen\"}],\n  \"chain\": [{\"name\": \"节点\", \"layer\": \"upstream|mid|downstream\"}],\n  \"evidence_excerpts\": [{\"title\": \"\", \"source\": \"\", \"url\": \"\", \"published_at\": \"\", \"excerpt\": \"\", \"kind\": \"web|xiaozuowen|policy\"}]\n}"
+}

@@ -1,0 +1,30 @@
+{
+  "colors": {
+    "bg": "#070B14",
+    "card": "#121A2A",
+    "border": "#1E2A40",
+    "text": "#F2F5FA",
+    "muted": "#9AA8C0",
+    "accent": "#4C8DFF",
+    "hypothesis": "#E8A54B",
+    "verified": "#4C8DFF",
+    "inquiry": "#E57373",
+    "relation": {
+      "收入已兑现": "#3DDC97",
+      "订单或在建": "#4C8DFF",
+      "仅公告布局": "#C9A227",
+      "纯市场传说": "#9AA8C0"
+    }
+  },
+  "typography": {
+    "fontFamily": "\"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", \"Heiti SC\", sans-serif",
+    "basePx": 19,
+    "bodyMinPx": 18,
+    "titlePx": 32,
+    "lineHeight": 1.65
+  },
+  "layout": {
+    "cardPadding": "28px",
+    "desktopMin": 1280
+  }
+}
